@@ -1,0 +1,135 @@
+/* ===== Global Styles ===== */
+body {
+  font-family: 'Poppins', sans-serif;
+  background-color: #fffdf7;
+  color: #2a2a2a;
+  margin: 0;
+  padding: 0;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: 'Playfair Display', serif;
+  color: #d4af37; /* fallback gold */
+  letter-spacing: 1px;
+  margin-bottom: 0.5rem;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+  transition: color 0.3s ease;
+}
+
+a:hover {
+  color: #d4af37;
+}
+
+/* ===== Buttons ===== */
+button, .btn {
+  background: linear-gradient(135deg, #f6e7b2, #d4af37);
+  border: 2px solid #000;
+  border-radius: 2rem;
+  padding: 0.6rem 1.5rem;
+  font-weight: 600;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+  cursor: pointer;
+}
+
+button:hover, .btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 6px rgba(0,0,0,0.2);
+}
+
+/* ===== Pixel Border Style ===== */
+.px-border {
+  box-shadow: 0 0 0 1px #000, 4px 4px 0 0 #000;
+  border: 1px solid #000;
+  border-radius: 1rem;
+}
+
+/* ===== Auto-scrolling Carousel ===== */
+.scroll-container {
+  display: flex;
+  overflow: hidden;
+  white-space: nowrap;
+  animation: scroll 30s linear infinite;
+  padding: 0.5rem 0;
+}
+
+.scroll-container img {
+  flex: 0 0 auto;
+  width: 250px;
+  height: 250px;
+  object-fit: cover;
+  margin-right: 1rem;
+  border: 2px solid #000;
+  box-shadow: 0 0 0 1px #000, 4px 4px 0 0 #000;
+  border-radius: 1.5rem;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.scroll-container img:hover {
+  transform: scale(1.05);
+  box-shadow: 0 6px 10px rgba(0,0,0,0.25);
+}
+
+@keyframes scroll {
+  0% { transform: translateX(0); }
+  100% { transform: translateX(-50%); }
+}
+
+/* ===== Section Headings ===== */
+section h2 {
+  /* fallback solid color */
+  color: #d4af37;
+
+  /* gradient text effect */
+  background: linear-gradient(to right, #ffb6c1, #ffd1dc);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+
+  /* for modern Firefox */
+  background-clip: text;
+  color: transparent;
+
+  font-weight: 700;
+  text-align: center;
+  margin-bottom: 1.5rem;
+}
+
+/* ===== Card Style ===== */
+.card {
+  background: #fff;
+  border: 1px solid #000;
+  border-radius: 1.5rem;
+  padding: 1rem;
+  box-shadow: 0 0 0 1px #000, 4px 4px 0 0 #000;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 12px rgba(0,0,0,0.25);
+}
+
+/* ===== Footer ===== */
+footer {
+  background: #fefefe;
+  padding: 2rem;
+  text-align: center;
+  border-top: 2px solid #000;
+  margin-top: 2rem;
+}
+
+footer p {
+  font-size: 0.9rem;
+  color: #555;
+}
+
+/* ===== Utility ===== */
+.text-center { text-align: center; }
+.mt-2 { margin-top: 0.5rem; }
+.mt-4 { margin-top: 1rem; }
+.mt-6 { margin-top: 1.5rem; }
+.mb-2 { margin-bottom: 0.5rem; }
+.mb-4 { margin-bottom: 1rem; }

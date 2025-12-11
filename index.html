@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>AUREA – Tarnish Jewellery</title>
+    <script type="module" src="/src/main.jsx"></script>
+    <link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet">
+    <link href="style.css" rel="stylesheet">
+  </head>
+  <body class="bg-[#fffdf7] text-black">
+    <!-- Announcement Bar -->
+    <div class="px-border text-center text-sm py-2 bg-pink-50 font-medium">
+      Free shipping above ₹1,999 • Easy returns • Tarnish‑Safe Warranty
+    </div>
+
+    <!-- Navbar -->
+    <header class="px-border bg-white sticky top-0 z-50">
+      <div class="max-w-7xl mx-auto flex items-center justify-between px-4 py-3">
+        <h1 class="text-2xl font-extrabold tracking-wide text-pink-600">AUREA</h1>
+        <nav class="hidden md:flex gap-6 font-medium">
+          <a href="#collections" class="hover:underline">Collections</a>
+          <a href="#bestsellers" class="hover:underline">Bestsellers</a>
+          <a href="#about" class="hover:underline">About Us</a>
+          <a href="#contact" class="hover:underline">Contact</a>
+        </nav>
+        <button class="btn">Cart</button>
+      </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="max-w-7xl mx-auto px-4 py-12 grid md:grid-cols-2 gap-8 items-center">
+      <div>
+        <h2 class="text-4xl md:text-5xl font-extrabold leading-tight text-pink-700">Luxury That Lasts</h2>
+        <p class="mt-4 text-lg text-gray-700">
+          Discover tarnish‑safe, hypoallergenic jewellery designed for everyday elegance.
+          Crafted with love, made to shine forever.
+        </p>
+        <div class="mt-6 flex gap-4">
+          <button class="btn">Shop Now</button>
+          <button class="btn bg-pink-100 text-pink-700">View Collections</button>
+        </div>
+      </div>
+      <div>
+        <img class="rounded-2xl px-border" src="images/il_794xN.2648324090_hcee.jpg" alt="Jewellery Hero" />
+      </div>
+    </section>
+
+    <!-- Collections -->
+    <section id="collections" class="max-w-7xl mx-auto px-4 py-12">
+      <h2 class="section-title">Our Collections</h2>
+      <div class="grid grid-cols-2 md:grid-cols-4 gap-6 mt-6">
+        <div class="card text-center">
+          <img src="images/c3403872a35edc6848f58221acad28cc.jpg" class="rounded-xl mb-2" />
+          <h3 class="font-semibold">Necklaces</h3>
+          <p class="text-sm text-gray-600">Elegant everyday wear</p>
+        </div>
+        <div class="card text-center">
+          <img src="images/7c1ce0d04f52aac8543c9adb5f7aa176.jpg" class="rounded-xl mb-2" />
+          <h3 class="font-semibold">Earrings</h3>
+          <p class="text-sm text-gray-600">Statement pieces</p>
+        </div>
+        <div class="card text-center">
+          <img src="images/ee0075fdd6754222259bfc2f975538e4.jpg" class="rounded-xl mb-2" />
+          <h3 class="font-semibold">Rings</h3>
+          <p class="text-sm text-gray-600">Stackable & timeless</p>
+        </div>
+        <div class="card text-center">
+          <img src="images/c80adaf81f87f5164a1e5c0c7e5327b8.jpg" class="rounded-xl mb-2" />
+          <h3 class="font-semibold">Bracelets</h3>
+          <p class="text-sm text-gray-600">Chic minimal styles</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Bestsellers -->
+    <section id="bestsellers" class="max-w-7xl mx-auto px-4 py-12">
+      <h2 class="section-title">Bestsellers</h2>
+      <div class="grid sm:grid-cols-2 md:grid-cols-4 gap-6 mt-6">
+        <div class="card">
+          <img src="images/TRIFA21233_2_enlarged.webp" class="rounded-xl mb-3" />
+          <h3 class="font-semibold">Auric Leaf Choker</h3>
+          <p class="text-pink-700 font-bold mt-1">₹2,499</p>
+          <button class="btn mt-2">Add to Cart</button>
+        </div>
+        <div class="card">
+          <img src="images/Swarovski-Crystal-Drop-Earrings-in-glass.jpg" class="rounded-xl mb-3" />
+          <h3 class="font-semibold">Mina Drop Earrings</h3>
+          <p class="text-pink-700 font-bold mt-1">₹1,299</p>
+          <button class="btn mt-2">Add to Cart</button>
+        </div>
+        <div class="card">
+          <img src="images/ab0072d5863b9eab609c0c57889f640b.jpg" class="rounded-xl mb-3" />
+          <h3 class="font-semibold">Noor Stackable Rings</h3>
+          <p class="text-pink-700 font-bold mt-1">₹1,899</p>
+          <button class="btn mt-2">Add to Cart</button>
+        </div>
+        <div class="card">
+          <img src="images/bezel-bracelets.jpg" class="rounded-xl mb-3" />
+          <h3 class="font-semibold">Zari Tennis Bracelet</h3>
+          <p class="text-pink-700 font-bold mt-1">₹2,899</p>
+          <button class="btn mt-2">Add to Cart</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Auto scrolling images -->
+    <section class="max-w-7xl mx-auto px-4 py-12">
+      <h2 class="section-title">Our Inspirations</h2>
+      <div class="scroll-container mt-6">
+        <img src="https://images.unsplash.com/photo-1523293835869-62a99a7e9b51?q=80&w=600" alt="inspiration 1" />
+        <img src="https://images.unsplash.com/photo-1599643477877-530eb83abc8e?q=80&w=600" alt="inspiration 2" />
+        <img src="https://images.unsplash.com/photo-1520975693416-35a6f1f16769?q=80&w=600" alt="inspiration 3" />
+        <img src="https://images.unsplash.com/photo-1611599538311-803c1f35c6da?q=80&w=600" alt="inspiration 4" />
+        <img src="https://images.unsplash.com/photo-1523293835869-62a99a7e9b51?q=80&w=600" alt="inspiration 1" />
+        <img src="https://images.unsplash.com/photo-1599643477877-530eb83abc8e?q=80&w=600" alt="inspiration 2" />
+        <img src="https://images.unsplash.com/photo-1520975693416-35a6f1f16769?q=80&w=600" alt="inspiration 3" />
+        <img src="https://images.unsplash.com/photo-1611599538311-803c1f35c6da?q=80&w=600" alt="inspiration 4" />
+      </div>
+      </div>
+    </section>
+
+    <!-- About Us -->
+    <section id="about" class="max-w-7xl mx-auto px-4 py-12">
+      <h2 class="section-title">About Us</h2>
+      <p class="mt-4 text-gray-700 leading-relaxed">
+        At AUREA, we believe jewellery should be as strong as the women who wear it.
+        Every piece is crafted with care, coated for tarnish resistance, and designed for lasting beauty.
+        Our mission is to make luxury accessible while celebrating individuality and elegance.
+      </p>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="max-w-7xl mx-auto px-4 py-12">
+      <h2 class="section-title">Get In Touch</h2>
+      <form class="mt-6 grid gap-4 max-w-md">
+        <input type="text" placeholder="Your Name" class="px-border rounded-xl p-3" />
+        <input type="email" placeholder="Your Email" class="px-border rounded-xl p-3" />
+        <textarea placeholder="Message" rows="4" class="px-border rounded-xl p-3"></textarea>
+        <button class="btn">Send Message</button>
+      </form>
+    </section>
+
+    <!-- Footer -->
+    <footer class="px-border bg-white py-8 text-center text-sm text-gray-600">
+      © 2025 AUREA Jewellery. All Rights Reserved.
+    </footer>
+  </body>
+</html>
